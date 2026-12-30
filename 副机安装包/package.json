@@ -1,0 +1,17 @@
+{
+  "name": "midscene-lan-runner",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "局域网 Windows 副机 Midscene (@midscene/computer) 桌面视觉操控与单槽接单 Daemon 一键运行包",
+  "scripts": {
+    "test:smoke": "node test-computer.mjs",
+    "playground": "npx -y @midscene/computer-playground",
+    "daemon": "node daemon/server.mjs"
+  },
+  "dependencies": {
+    "@midscene/computer": "latest",
+    "dotenv": "^16.4.7",
+    "tsx": "^4.19.2"
+  }
+}

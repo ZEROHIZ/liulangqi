@@ -1,0 +1,14 @@
+{
+  "daemon_url": "http://192.168.110.30:3390",
+  "auth_token": "lan-midscene-token-2026",
+  "default_platform": "toutiao",
+  "default_account": "tt-01",
+  "accounts": {
+    "tt-01": {
+      "platform": "toutiao",
+      "dir": "01-老周记账本",
+      "bit_browser_id": "请填写比特浏览器窗口ID",
+      "expected_nickname": "老周记账本"
+    }
+  }
+}

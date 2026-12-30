@@ -1,0 +1,11 @@
+config.json
+screenshots/
+副机安装包/.env
+副机安装包/node_modules/
+副机安装包/inbox/
+副机安装包/data/
+副机安装包/logs/
+副机安装包/midscene_run/
+__pycache__/
+*.pyc
+
